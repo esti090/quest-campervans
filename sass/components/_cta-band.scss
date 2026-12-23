@@ -1,0 +1,30 @@
+@use '../utilities' as *;
+
+// Bloque: franja de llamada a la acción
+.cta-band {
+  padding: $space-7 $space-6;
+  border-radius: $radius-lg;
+  background-color: $color-forest;
+  @include wave-pattern('C8DB3C', 0.28);
+  color: $color-white;
+  text-align: center;
+
+  &__title {
+    margin-bottom: $space-3;
+    color: $color-white;
+  }
+
+  &__text {
+    max-width: 520px;
+    margin: 0 auto;
+    color: rgba(255, 255, 255, 0.82);
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: $space-3;
+    margin-top: $space-5;
+  }
+}

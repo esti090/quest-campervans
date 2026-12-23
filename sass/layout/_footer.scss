@@ -2,9 +2,22 @@
 
 // Bloque: pie del sitio
 .site-footer {
+  position: relative;
   padding-block: $space-8 $space-6;
   background: $color-forest-dark;
   color: rgba(255, 255, 255, 0.78);
+
+  // Franja de ondas en el borde superior
+  &::before {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 48px;
+    @include wave-pattern('C8DB3C', 0.22);
+    background-repeat: repeat-x;
+    content: '';
+  }
 
   &__grid {
     display: grid;

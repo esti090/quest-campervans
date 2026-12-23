@@ -1,0 +1,55 @@
+@use '../utilities' as *;
+
+// Bloque: testimonio
+.testimonial {
+  display: flex;
+  flex-direction: column;
+  gap: $space-5;
+  height: 100%;
+  margin: 0;
+  padding: $space-6;
+  border: 1px solid $color-line;
+  border-radius: $radius-md;
+  background: $color-white;
+
+  &__quote {
+    margin: 0;
+    color: $color-ink;
+    font-family: $font-heading;
+    font-size: 1.15rem;
+    line-height: 1.5;
+    &::before {
+      display: block;
+      margin-bottom: $space-2;
+      color: $color-accent;
+      font-size: 3rem;
+      line-height: 0.6;
+      content: '“';
+    }
+  }
+
+  &__author {
+    display: flex;
+    align-items: center;
+    gap: $space-3;
+    margin-top: auto;
+    font-weight: 600;
+  }
+
+  &__avatar {
+    @include flex-center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: $color-forest-soft;
+    color: $color-forest;
+    font-weight: 700;
+  }
+
+  &__role {
+    display: block;
+    color: $color-muted;
+    font-size: 0.85rem;
+    font-weight: 400;
+  }
+}

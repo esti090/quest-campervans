@@ -1,0 +1,30 @@
+@use '../utilities' as *;
+
+// Bloque: galería de fotos
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: $space-3;
+  list-style: none;
+
+  @media (min-width: $bp-md) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  &__item {
+    overflow: hidden;
+    border-radius: $radius-md;
+    aspect-ratio: 1 / 1;
+    background: $color-sand-dark;
+  }
+
+  &__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+    &:hover {
+      transform: scale(1.04);
+    }
+  }
+}

@@ -17,7 +17,11 @@
 <header class="site-header">
     <div class="container site-header__inner">
         <a href="../index.html" class="site-header__brand">
-            <span class="site-header__logo" aria-hidden="true">Q</span>
+            <svg class="site-header__logo" viewBox="28 22 190 190" aria-hidden="true" focusable="false">
+                <!-- Filtro que pasa el fondo verde del logo al verde de la marca (#1e4d3b) sin tocar el unicornio -->
+                <defs><filter id="logo-recolor" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1.1429 0 0 0 -0.1424  0 2.2237 0 0 -1.1804  0 0 1.5963 0 -0.5446  0 0 0 1 0"/></filter></defs>
+                <image href="../img/1798020923465_image.png" width="247" height="333" filter="url(#logo-recolor)"/>
+            </svg>
             Quest Campervans
         </a>
 
@@ -138,7 +142,7 @@
     <div class="container">
         <div class="site-footer__grid">
             <div>
-                <p class="site-footer__brand">Quest Campervans</p>
+                <svg class="site-footer__logo" viewBox="0 0 247 333" role="img" aria-label="Quest Campervans"><image href="../img/1798020923465_image.png" width="247" height="333" filter="url(#logo-recolor)"/></svg>
                 <p class="site-footer__text">Estamos aquí para ayudarte en cada paso de tu aventura.</p>
                 <ul class="site-footer__contact">
                     <li>+34 123 456 789</li>

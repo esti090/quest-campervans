@@ -1,33 +1,27 @@
+@use 'variables' as *;
 
-
-// MIXIN 1: Para enlaces de navegación
-@mixin nav-links($bg-color, $text-color, $hover-color) {
-  text-decoration: none;
-  font-weight: 700;
-  padding: 8px 10px;
-  border-radius: 10px;
-  transition: 0.2s;
-  display: inline-block;
-  background-color: $bg-color;
-  color: $text-color;
-  
-  &:hover {
-    background-color: $hover-color;
-  }
+// Anillo de foco accesible y visible
+@mixin focus-ring($color: $color-accent) {
+  outline: 3px solid $color;
+  outline-offset: 3px;
 }
 
-// MIXIN 2: Para flexbox
-@mixin flex-valores($align, $justify) {
+// Centrar contenido con flex
+@mixin flex-center($justify: center, $align: center) {
   display: flex;
-  align-items: $align;
   justify-content: $justify;
+  align-items: $align;
 }
 
-// MIXIN 3: Para tarjetas
-@mixin card-styles($padding: 18px, $bg-color: white, $shadow-intensity: 0.08) {
-  background: $bg-color;
-  border-radius: 16px;
-  padding: $padding;
-  box-shadow: 0 10px 22px rgba(0,0,0,$shadow-intensity);
-  transition: 0.2s;
+// Texto solo para lectores de pantalla
+@mixin visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }

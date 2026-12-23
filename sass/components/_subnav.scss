@@ -1,0 +1,45 @@
+@use '../utilities' as *;
+
+// Bloque: navegación interna de página
+.subnav {
+  position: sticky;
+  top: $header-height;
+  z-index: 40;
+  padding-block: $space-3;
+  border-bottom: 1px solid $color-line;
+  background: $color-cream;
+
+  &__list {
+    display: flex;
+    gap: $space-2;
+    overflow-x: auto;
+    list-style: none;
+    justify-content: flex-start;
+    @media (min-width: $bp-md) {
+      justify-content: center;
+    }
+  }
+
+  &__link {
+    display: block;
+    padding: $space-2 $space-4;
+    border-radius: $radius-pill;
+    color: $color-muted;
+    font-weight: 500;
+    text-decoration: none;
+    white-space: nowrap;
+    &:hover {
+      background: $color-forest-soft;
+      color: $color-forest-dark;
+    }
+  }
+}
+
+// Bloque: barra de filtros
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: $space-2;
+  margin-bottom: $space-6;
+}

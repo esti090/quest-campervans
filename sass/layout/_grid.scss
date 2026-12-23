@@ -1,0 +1,24 @@
+@use '../utilities' as *;
+
+// Bloque: rejilla responsive
+.grid {
+  display: grid;
+  gap: $space-5;
+
+  @media (min-width: $bp-sm) {
+    &--2,
+    &--3,
+    &--4 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: $bp-lg) {
+    &--3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    &--4 {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+}

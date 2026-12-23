@@ -871,13 +871,6 @@ ul {
   font-size: 1.5rem;
   font-weight: 700;
 }
-.site-footer__logo {
-  display: block;
-  width: 96px;
-  height: auto;
-  margin-bottom: 1rem;
-  border-radius: 14px;
-}
 .site-footer__text {
   max-width: 320px;
   font-size: 0.95rem;
@@ -909,4 +902,33 @@ ul {
   border-top: 1px solid rgba(255, 255, 255, 0.14);
   font-size: 0.85rem;
   text-align: center;
+}
+
+/* ---------- Patrón de ondas (inspirado en la crin del logo) ---------- */
+.cta-band {
+  background-color: #1e4d3b;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='48' viewBox='0 0 120 48'%3E%3Cg fill='none' stroke='%23C8DB3C' stroke-width='3.5' stroke-linecap='round' stroke-opacity='.28'%3E%3Cpath d='M0 12 Q15 4 30 12 T60 12 T90 12 T120 12'/%3E%3Cpath d='M0 21 Q15 13 30 21 T60 21 T90 21 T120 21'/%3E%3Cpath d='M0 30 Q15 22 30 30 T60 30 T90 30 T120 30'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 150px 60px;
+}
+.hero--plain {
+  background-color: #fffcf6;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='48' viewBox='0 0 120 48'%3E%3Cg fill='none' stroke='%23E8A33A' stroke-width='3.5' stroke-linecap='round' stroke-opacity='.55'%3E%3Cpath d='M0 12 Q15 4 30 12 T60 12 T90 12 T120 12'/%3E%3Cpath d='M0 21 Q15 13 30 21 T60 21 T90 21 T120 21'/%3E%3Cpath d='M0 30 Q15 22 30 30 T60 30 T90 30 T120 30'/%3E%3C/g%3E%3C/svg%3E");
+  background-position: bottom center;
+  background-repeat: repeat-x;
+  background-size: 150px 60px;
+  padding-bottom: 5rem;
+}
+.site-footer {
+  position: relative;
+}
+.site-footer::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 48px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='48' viewBox='0 0 120 48'%3E%3Cg fill='none' stroke='%23C8DB3C' stroke-width='3.5' stroke-linecap='round' stroke-opacity='.22'%3E%3Cpath d='M0 12 Q15 4 30 12 T60 12 T90 12 T120 12'/%3E%3Cpath d='M0 21 Q15 13 30 21 T60 21 T90 21 T120 21'/%3E%3Cpath d='M0 30 Q15 22 30 30 T60 30 T90 30 T120 30'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-size: 150px 60px;
+  content: '';
 }

@@ -1,0 +1,54 @@
+@use '../utilities' as *;
+
+// Bloque: sección de página con cabecera opcional
+.section {
+  padding-block: $space-8;
+
+  &--muted {
+    background: $color-cream;
+    border-block: 1px solid $color-line;
+  }
+
+  &--tight {
+    padding-block: $space-7;
+  }
+
+  &__header {
+    max-width: 680px;
+    margin: 0 auto $space-7;
+    text-align: center;
+  }
+
+  &__header--left {
+    margin-left: 0;
+    text-align: left;
+  }
+
+  &__eyebrow {
+    display: inline-block;
+    margin-bottom: $space-3;
+    color: $color-accent-dark;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  &__title {
+    margin-bottom: $space-4;
+  }
+
+  &__lead {
+    color: $color-muted;
+    font-size: 1.1rem;
+  }
+
+  &__note {
+    margin-top: $space-6;
+    color: $color-muted;
+    text-align: center;
+    strong {
+      color: $color-forest;
+    }
+  }
+}

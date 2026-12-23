@@ -3,179 +3,199 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quest - Inicio</title>
-
-    <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-          rel="stylesheet"
-          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
-          crossorigin="anonymous">
-
-    <!-- CSS -->
+    <title>Quest Campervans · Alquiler de campers</title>
+    <meta name="description" content="Alquila tu campervan y viaja a tu ritmo: rutas personalizadas, viajes sostenibles y una comunidad de viajeros.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./css/style.css">
-
-    <style>
-        .navbar .nav-link.active {
-            color: #ECB23D !important;
-            font-weight: 700;
-        }
-
-        .navbar .nav-link:hover {
-            color: #fffefd !important;
-            opacity: 0.9;
-        }
-    </style>
+    <script src="./js/main.js" defer></script>
 </head>
-
 <body>
+<a class="skip-link" href="#main">Saltar al contenido</a>
 
-<header class="navbar navbar-expand-md navbar-light">
-    <div class="container">
-        <h1 class="navbar-brand text-white">Quest Campervans</h1>
+<header class="site-header">
+    <div class="container site-header__inner">
+        <a href="./index.html" class="site-header__brand">
+            <span class="site-header__logo" aria-hidden="true">Q</span>
+            Quest Campervans
+        </a>
 
-        <button class="navbar-toggler" type="button"
-                data-bs-toggle="collapse" data-bs-target="#mainNav"
-                aria-controls="mainNav" aria-expanded="false"
-                aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
+        <button class="site-header__toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+            <span class="site-header__toggle-bar" aria-hidden="true"></span>
+            <span class="visually-hidden">Abrir menú</span>
         </button>
 
-        <nav id="mainNav" class="collapse navbar-collapse">
-            <ul class="navbar-nav ms-auto">
-                <li class="nav-item">
-                    <a href="#" class="nav-link active">Inicio</a>
-                </li>
-                <li class="nav-item">
-                    <a href="./pages/alquilar_camper.html" class="nav-link text-white">Alquilar camper</a>
-                </li>
-                <li class="nav-item">
-                    <a href="./pages/planificador.html" class="nav-link text-white">Planificador</a>
-                </li>
-                <li class="nav-item">
-                    <a href="./pages/comunidad.html" class="nav-link text-white">Comunidad</a>
-                </li>
-                <li class="nav-item">
-                    <a href="./pages/siempre_contigo.html" class="nav-link text-white">Siempre contigo</a>
-                </li>
+        <nav id="main-nav" class="site-header__nav" aria-label="Principal">
+            <ul class="site-header__list">
+                <li><a href="#main" class="site-header__link site-header__link--active" aria-current="page">Inicio</a></li>
+                <li><a href="./pages/alquilar_camper.html" class="site-header__link">Alquilar camper</a></li>
+                <li><a href="./pages/planificador.html" class="site-header__link">Planificador</a></li>
+                <li><a href="./pages/comunidad.html" class="site-header__link">Comunidad</a></li>
+                <li><a href="./pages/siempre_contigo.html" class="site-header__link">Siempre contigo</a></li>
             </ul>
         </nav>
 
-        <div class="registro">
-            <a href="#" class="btn btn-light">Registrarse</a>
-        </div>
+        <a href="./pages/comunidad.html#registro" class="btn btn--primary btn--small site-header__cta">Registrarse</a>
     </div>
 </header>
 
-<main>
+<main id="main">
 
-    <!-- HERO -->
-    <section class="container py-5 text-center">
-        <h2 class="gancho">
-            Viaja a tu ritmo, con tu estilo.
-            <span class="texto-destacado">La carretera es tuya.</span>
-        </h2>
-
-        <p class="intro">
-            Planifica tu aventura.<br>
-            <em>¿Primera vez? Descubre cómo funciona.</em>
-        </p>
-
-        <img src="./img/inicio.png" alt="imagen-inicio" class="img-fluid rounded shadow">
+    <section class="hero hero--image" style="--hero-image: url('./img/inicio.png')">
+        <div class="container hero__inner">
+            <span class="hero__eyebrow">Alquiler de campervans</span>
+            <h1 class="hero__title">Viaja a tu ritmo, con tu estilo. <span class="hero__highlight">La carretera es tuya.</span></h1>
+            <p class="hero__lead">Planifica tu aventura. ¿Primera vez? Descubre cómo funciona.</p>
+            <div class="hero__actions">
+                <a href="./pages/alquilar_camper.html" class="btn btn--light">Elige tu camper</a>
+                <a href="./pages/planificador.html" class="btn btn--ghost-light">Planifica tu ruta</a>
+            </div>
+        </div>
     </section>
 
-    <!-- BENEFICIOS -->
-    <section class="beneficios-section container py-5 bg-light bg-opacity-25 rounded">
-    <h2 class="text-center mb-4">Beneficios</h2>
-
-    <div class="beneficios-grid">
-
-        <article class="card card-beneficio p-3">
-            <h3 class="text-quest">Rutas personalizadas</h3>
-            <img src="./img/rutas-personalizadas.png" alt="Rutas personalizadas" class="img-fluid rounded mb-3">
-            <p>Elige playas, montañas o ciudades históricas.</p>
-        </article>
-
-        <article class="card card-beneficio p-3">
-            <h3 class="text-quest">Viaje sostenible</h3>
-            <img src="./img/viaje-sostenible.png" alt="Viaje sostenible" class="img-fluid rounded mb-3">
-            <p>Campervans eléctricas +1 árbol plantado por reserva.</p>
-        </article>
-
-        <article class="card card-beneficio p-3">
-            <h3 class="text-quest">Comunidad activa</h3>
-            <img src="./img/comunidad-activa.png" alt="Comunidad activa" class="img-fluid rounded mb-3">
-            <p>Conecta con otros viajeros y comparte rutas.</p>
-        </article>
-
-    </div>
-</section>
-
-    <!-- PRODUCTOS -->
-
-       <section class="container py-5">
-    <div class="text-center mb-4">
-        <h2 class="mb-3">Productos</h2>
-
-        <h4 class="productos text-quest">
-            ¿Eres de capuchina, perfilada o furgo camper?
-        </h4>
-
-        <p class="productosdescribe mx-auto" style="max-width: 780px;">
-            No todos los viajeros son iguales. Por eso nuestras campervans tampoco lo son.
-            Descubre cuál se adapta a tu forma de explorar.
-        </p>
-    </div>
-
-    <div class="productos-grid">
-        <article class="producto-card">
-            <img src="./img/capuchina1.png" alt="Capuchina" class="img-fluid rounded mb-3">
-            <h3>Capuchina</h3>
-            <p>Ideal para familias o grupos que buscan amplitud, comodidad y espacio extra para viajar sin renunciar a nada.</p>
-        </article>
-
-        <article class="producto-card">
-            <img src="./img/perfilada1.png" alt="Perfilada" class="img-fluid rounded mb-3">
-            <h3>Perfilada</h3>
-            <p>La opción equilibrada: cómoda, funcional y perfecta para quienes quieren confort con un diseño más compacto.</p>
-        </article>
-
-        <article class="producto-card">
-            <img src="./img/campervan1.png" alt="Furgo camper" class="img-fluid rounded mb-3">
-            <h3>Furgo camper</h3>
-            <p>Ágil, práctica y versátil. Perfecta para escapadas espontáneas y viajeros que priorizan libertad de movimiento.</p>
-        </article>
-    </div>
-
+    <section class="section" aria-labelledby="beneficios-titulo">
+        <div class="container">
+            <header class="section__header">
+                <span class="section__eyebrow">Por qué Quest</span>
+                <h2 id="beneficios-titulo" class="section__title">Beneficios</h2>
+                <p class="section__lead">Todo lo que necesitas para viajar con libertad, sin preocuparte por nada más.</p>
+            </header>
+            <div class="grid grid--3">
+                <article class="card card--hover">
+                    <div class="card__media">
+                        <img src="./img/rutas-personalizadas.png" alt="Pareja planificando una ruta junto a su camper" class="card__image" loading="lazy">
+                    </div>
+                    <div class="card__body">
+                        <h3 class="card__title">Rutas personalizadas</h3>
+                        <p class="card__text">Elige playas, montañas o ciudades históricas.</p>
+                    </div>
+                </article>
+                <article class="card card--hover">
+                    <div class="card__media">
+                        <img src="./img/viaje-sostenible.png" alt="Camper eléctrica junto a un árbol recién plantado" class="card__image" loading="lazy">
+                    </div>
+                    <div class="card__body">
+                        <h3 class="card__title">Viaje sostenible</h3>
+                        <p class="card__text">Campervans eléctricas y un árbol plantado por cada reserva.</p>
+                    </div>
+                </article>
+                <article class="card card--hover">
+                    <div class="card__media">
+                        <img src="./img/comunidad-activa.png" alt="Grupo de viajeros reunidos junto a sus campers" class="card__image" loading="lazy">
+                    </div>
+                    <div class="card__body">
+                        <h3 class="card__title">Comunidad activa</h3>
+                        <p class="card__text">Conecta con otros viajeros y comparte rutas.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
     </section>
 
-    <!-- HISTORIAS -->
-    <section class="container py-5">
-        <h2 class="text-center mb-4">Historias sobre ruedas</h2>
-
-        <div class="historias">
-            <h3>Carlos</h3>
-            <p>Gracias a Quest descubrí rincones que nunca hubiera imaginado. ¡Y conocí a mi tribu de viajeros!</p>
+    <section class="section section--muted" aria-labelledby="productos-titulo">
+        <div class="container">
+            <header class="section__header">
+                <span class="section__eyebrow">Productos</span>
+                <h2 id="productos-titulo" class="section__title">¿Eres de capuchina, perfilada o furgo camper?</h2>
+                <p class="section__lead">No todos los viajeros son iguales. Por eso nuestras campervans tampoco lo son. Descubre cuál se adapta a tu forma de explorar.</p>
+            </header>
+            <div class="grid grid--3">
+                <article class="card card--hover">
+                    <div class="card__media card__media--contain">
+                        <img src="./img/capuchina1.png" alt="Ilustración de camper capuchina" class="card__image" loading="lazy">
+                    </div>
+                    <div class="card__body">
+                        <h3 class="card__title">Capuchina</h3>
+                        <p class="card__text">Ideal para familias o grupos que buscan amplitud, comodidad y espacio extra para viajar sin renunciar a nada.</p>
+                        <a href="./pages/alquilar_camper.html" class="card__link">Ver modelos →</a>
+                    </div>
+                </article>
+                <article class="card card--hover">
+                    <div class="card__media card__media--contain">
+                        <img src="./img/perfilada1.png" alt="Ilustración de camper perfilada" class="card__image" loading="lazy">
+                    </div>
+                    <div class="card__body">
+                        <h3 class="card__title">Perfilada</h3>
+                        <p class="card__text">La opción equilibrada: cómoda, funcional y perfecta para quienes quieren confort con un diseño más compacto.</p>
+                        <a href="./pages/alquilar_camper.html" class="card__link">Ver modelos →</a>
+                    </div>
+                </article>
+                <article class="card card--hover">
+                    <div class="card__media card__media--contain">
+                        <img src="./img/campervan1.png" alt="Ilustración de furgo camper" class="card__image" loading="lazy">
+                    </div>
+                    <div class="card__body">
+                        <h3 class="card__title">Furgo camper</h3>
+                        <p class="card__text">Ágil, práctica y versátil. Perfecta para escapadas espontáneas y viajeros que priorizan libertad de movimiento.</p>
+                        <a href="./pages/alquilar_camper.html" class="card__link">Ver modelos →</a>
+                    </div>
+                </article>
+            </div>
         </div>
+    </section>
 
-        <div class="historias">
-            <h3>Ana</h3>
-            <p>Viajamos sin prisa y sin huella. El equipo de Quest nos ayudó con todo, incluso encontramos campings eco-friendly.</p>
+    <section class="section" aria-labelledby="historias-titulo">
+        <div class="container">
+            <header class="section__header">
+                <span class="section__eyebrow">Testimonios</span>
+                <h2 id="historias-titulo" class="section__title">Historias sobre ruedas</h2>
+            </header>
+            <div class="grid grid--3">
+                <figure class="testimonial">
+                    <blockquote class="testimonial__quote">Gracias a Quest descubrí rincones que nunca hubiera imaginado. ¡Y conocí a mi tribu de viajeros!</blockquote>
+                    <figcaption class="testimonial__author">
+                        <span class="testimonial__avatar" aria-hidden="true">C</span>
+                        <span>Carlos<span class="testimonial__role">Viajero frecuente</span></span>
+                    </figcaption>
+                </figure>
+                <figure class="testimonial">
+                    <blockquote class="testimonial__quote">Viajamos sin prisa y sin huella. El equipo de Quest nos ayudó con todo, incluso encontramos campings eco-friendly.</blockquote>
+                    <figcaption class="testimonial__author">
+                        <span class="testimonial__avatar" aria-hidden="true">A</span>
+                        <span>Ana<span class="testimonial__role">Viaje en pareja</span></span>
+                    </figcaption>
+                </figure>
+                <figure class="testimonial">
+                    <blockquote class="testimonial__quote">La campervan eléctrica era perfecta. Recargábamos mientras disfrutábamos de las playas del norte. Una experiencia increíble.</blockquote>
+                    <figcaption class="testimonial__author">
+                        <span class="testimonial__avatar" aria-hidden="true">M</span>
+                        <span>Miguel<span class="testimonial__role">Ruta por el norte</span></span>
+                    </figcaption>
+                </figure>
+            </div>
         </div>
+    </section>
 
-        <div class="historias">
-            <h3>Miguel</h3>
-            <p>La campervan eléctrica era perfecta. Recargábamos mientras disfrutábamos de las playas del norte. Una experiencia increíble.</p>
+    <section class="section section--tight">
+        <div class="container">
+            <div class="cta-band">
+                <h2 class="cta-band__title">Tu próxima aventura empieza aquí</h2>
+                <p class="cta-band__text">Cuéntanos cómo sueñas tu viaje y encontraremos la camper perfecta para ti.</p>
+                <div class="cta-band__actions">
+                    <a href="./pages/siempre_contigo.html" class="btn btn--light">Reservar mi camper</a>
+                    <a href="./pages/comunidad.html" class="btn btn--ghost-light">Conocer la comunidad</a>
+                </div>
+            </div>
         </div>
     </section>
 
 </main>
 
-<footer class="py-5">
+<footer class="site-footer">
     <div class="container">
-        <div class="row g-4">
-            <div class="col-12 col-md-6 col-lg-3">
-                <h4>Descubre</h4>
-                <ul class="contenedor-footer list-unstyled mb-0">
+        <div class="site-footer__grid">
+            <div>
+                <p class="site-footer__brand">Quest Campervans</p>
+                <p class="site-footer__text">Estamos aquí para ayudarte en cada paso de tu aventura.</p>
+                <ul class="site-footer__contact">
+                    <li>+34 123 456 789</li>
+                    <li>hola@questcampervans.com</li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="site-footer__title">Descubre</h2>
+                <ul class="site-footer__list">
                     <li>Nuestra flota</li>
                     <li>Planificador de rutas</li>
                     <li>Sostenibilidad</li>
@@ -183,49 +203,28 @@
                     <li>Gift cards</li>
                 </ul>
             </div>
-
-            <div class="col-12 col-md-6 col-lg-3">
-                <h4>Comunidad</h4>
-                <ul class="lista-footer list-unstyled mb-0">
+            <div>
+                <h2 class="site-footer__title">Comunidad</h2>
+                <ul class="site-footer__list">
                     <li>Foro de viajeros</li>
                     <li>Historias destacadas</li>
                     <li>Mapa de viajeros</li>
                     <li>Eventos Quest</li>
                 </ul>
             </div>
-
-            <div class="col-12 col-md-6 col-lg-3">
-                <h4>Ayuda</h4>
-                <ul class="lista-footer list-unstyled mb-0">
+            <div>
+                <h2 class="site-footer__title">Ayuda</h2>
+                <ul class="site-footer__list">
                     <li>Preguntas frecuentes</li>
                     <li>Contacto</li>
                     <li>Cancelaciones</li>
                     <li>Seguros</li>
                 </ul>
             </div>
-
-            <div class="col-12 col-md-6 col-lg-3">
-                <h4>Siempre contigo</h4>
-                <p>Estamos aquí para ayudarte en cada paso de tu aventura</p>
-                <ul class="lista lista-footer list-unstyled mb-0">
-                    <li>+34 123 456 789</li>
-                    <li>hola@questcampervans.com</li>
-                </ul>
-            </div>
         </div>
-
-        <div class="row mt-4">
-            <div class="col-12">
-                <div class="copyright text-center">
-                    <p class="mb-0">© 2025 Quest Campervans. Nos importa tu privacidad tanto como el planeta.</p>
-                </div>
-            </div>
-        </div>
+        <p class="site-footer__bottom">© 2025 Quest Campervans. Nos importa tu privacidad tanto como el planeta.</p>
     </div>
 </footer>
-
-<!-- BOOTSTRAP JS (ARREGLA EL MENÚ RESPONSIVE) -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>

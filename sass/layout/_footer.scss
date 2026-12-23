@@ -1,0 +1,64 @@
+@use '../utilities' as *;
+
+// Bloque: pie del sitio
+.site-footer {
+  padding-block: $space-8 $space-6;
+  background: $color-forest-dark;
+  color: rgba(255, 255, 255, 0.78);
+
+  &__grid {
+    display: grid;
+    gap: $space-6;
+    @media (min-width: $bp-sm) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    @media (min-width: $bp-lg) {
+      grid-template-columns: 1.4fr repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  &__brand {
+    margin-bottom: $space-3;
+    color: $color-white;
+    font-family: $font-heading;
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+
+  &__text {
+    max-width: 320px;
+    font-size: 0.95rem;
+  }
+
+  &__contact {
+    margin-top: $space-4;
+    list-style: none;
+    font-size: 0.95rem;
+    color: $color-white;
+  }
+
+  &__title {
+    margin-bottom: $space-4;
+    color: $color-white;
+    font-family: $font-body;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  &__list {
+    display: grid;
+    gap: $space-2;
+    list-style: none;
+    font-size: 0.95rem;
+  }
+
+  &__bottom {
+    margin-top: $space-7;
+    padding-top: $space-5;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    font-size: 0.85rem;
+    text-align: center;
+  }
+}

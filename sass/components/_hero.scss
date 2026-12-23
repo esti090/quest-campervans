@@ -77,8 +77,11 @@
   }
 
   &--plain {
-    padding-block: $space-8 $space-6;
+    padding-block: $space-8 5rem;
     border-bottom: 1px solid $color-line;
-    background: $color-cream;
+    background-color: $color-cream;
+    @include wave-pattern('E8A33A', 0.55);
+    background-position: bottom center;
+    background-repeat: repeat-x;
   }
 }

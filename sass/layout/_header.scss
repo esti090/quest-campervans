@@ -1,55 +1,149 @@
-header {
-  background-color: $bg-header;
-  min-height: 80px;
-  padding: 16px 20px;
-  @include flex-valores(center, space-between);
-  gap: 16px;
+@use '../utilities' as *;
+
+// Bloque: cabecera del sitio
+.site-header {
   position: sticky;
   top: 0;
-  z-index: 10;
+  z-index: 50;
+  background: rgba(255, 252, 246, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid $color-line;
 
-  h1 {
-    color: $title-color;
-    font-size: 22px;
-    white-space: nowrap;
+  &__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $space-5;
+    min-height: $header-height;
   }
 
-  nav {
-    ul {
-      @include flex-valores(center, center);
-      gap: 10px;
-      flex-wrap: wrap;
-      list-style: none;
-
-      li {
-        a {
-          @include nav-links($bg-nav, $text-primary, $color-accent);
-        }
-      }
+  &__brand {
+    display: inline-flex;
+    align-items: center;
+    gap: $space-2;
+    color: $color-forest-dark;
+    font-family: $font-heading;
+    font-size: 1.15rem;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+    @media (min-width: $bp-sm) {
+      font-size: 1.35rem;
     }
   }
 
-  .activo {
-    background-color: $text-primary !important;
-    color: white !important;
-    text-shadow: 1px 1px 6px rgba(0,0,0,0.4);
+  &__logo {
+    @include flex-center;
+    width: 36px;
+    height: 36px;
+    border-radius: $radius-sm;
+    background: $color-forest;
+    color: $color-white;
+    font-size: 1.1rem;
   }
 
-  .registro {
-    a {
-      color: $text-primary;
-      background-color: $title-color;
-      text-decoration: none;
-      padding: 10px 12px;
-      border-radius: 12px;
-      font-weight: 800;
-      transition: 0.2s;
-      white-space: nowrap;
+  &__toggle {
+    @include flex-center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid $color-line;
+    border-radius: $radius-sm;
+    background: $color-white;
+    cursor: pointer;
+  }
 
-      &:hover {
-        background-color: $color-accent;
-        color: $text-primary;
-      }
+  &__toggle-bar,
+  &__toggle-bar::before,
+  &__toggle-bar::after {
+    display: block;
+    width: 20px;
+    height: 2px;
+    border-radius: 2px;
+    background: $color-forest-dark;
+    content: '';
+    transition: transform $transition;
+  }
+
+  &__toggle-bar {
+    position: relative;
+    &::before {
+      position: absolute;
+      top: -6px;
+    }
+    &::after {
+      position: absolute;
+      top: 6px;
+    }
+  }
+
+  &__nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    display: none;
+    padding: $space-4 1.25rem $space-5;
+    background: $color-cream;
+    border-bottom: 1px solid $color-line;
+    box-shadow: $shadow-md;
+  }
+
+  &__nav--open {
+    display: block;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: $space-1;
+    list-style: none;
+  }
+
+  &__link {
+    display: block;
+    padding: $space-2 $space-3;
+    border-radius: $radius-sm;
+    color: $color-muted;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color $transition, background $transition;
+    &:hover {
+      color: $color-forest-dark;
+      background: $color-forest-soft;
+    }
+  }
+
+  &__link--active {
+    color: $color-forest-dark;
+    font-weight: 600;
+    background: $color-forest-soft;
+  }
+
+  &__cta {
+    display: none;
+  }
+
+  @media (min-width: $bp-md) {
+    &__toggle {
+      display: none;
+    }
+    &__nav {
+      position: static;
+      display: block;
+      padding: 0;
+      background: none;
+      border: 0;
+      box-shadow: none;
+    }
+    &__list {
+      flex-direction: row;
+      gap: $space-1;
+    }
+    &__link {
+      font-size: 0.95rem;
+    }
+    &__cta {
+      display: inline-flex;
     }
   }
 }

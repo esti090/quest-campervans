@@ -1,13 +1,46 @@
+// ---------- Tokens de diseño ----------
+// Color
+$color-forest: #1e4d3b;
+$color-forest-dark: #133227;
+$color-forest-soft: #e4eee8;
+$color-sand: #f6f1e7;
+$color-sand-dark: #ece4d3;
+$color-cream: #fffcf6;
+$color-ink: #1d2521;
+$color-muted: #56645c;
+$color-line: #e2dac8;
+$color-accent: #e8833a;
+$color-accent-dark: #b4581a;
+$color-white: #ffffff;
 
+// Tipografía
+$font-heading: 'Fraunces', Georgia, 'Times New Roman', serif;
+$font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 
-//colores principales
-$bg-header: rgb(31, 156, 123);        // fondo del header
-$title-color: rgb(254, 224, 185);      // color de títulos principales
-$bg-nav: #CED600;                      // fondo de navegación
-$text-primary: #14352C;                 // color de texto principal
-$bg-benefits: rgba(37,165,126,0.08);    // fondo de sección beneficios
-$border-input: rgba(20,53,44,0.18);      // borde de inputs
+// Espaciado (escala de 4px)
+$space-1: 0.25rem;
+$space-2: 0.5rem;
+$space-3: 0.75rem;
+$space-4: 1rem;
+$space-5: 1.5rem;
+$space-6: 2rem;
+$space-7: 3rem;
+$space-8: 4.5rem;
+$space-9: 6rem;
 
-// colores secundarios
-$color-accent: #ECB23D;                  // color de acento (hover, botones)
-$color-quest: #25A57E;                    // verde quest primario
+// Radios y sombras
+$radius-sm: 8px;
+$radius-md: 14px;
+$radius-lg: 24px;
+$radius-pill: 999px;
+$shadow-sm: 0 1px 2px rgba(29, 37, 33, 0.06), 0 2px 8px rgba(29, 37, 33, 0.05);
+$shadow-md: 0 8px 24px rgba(29, 37, 33, 0.08);
+$shadow-lg: 0 20px 48px rgba(29, 37, 33, 0.14);
+
+// Layout y breakpoints (mobile first)
+$container: 1200px;
+$bp-sm: 600px;
+$bp-md: 820px;
+$bp-lg: 1080px;
+$header-height: 72px;
+$transition: 0.2s ease;

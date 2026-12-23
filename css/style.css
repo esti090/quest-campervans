@@ -684,15 +684,11 @@ ul {
   }
 }
 .site-header__logo {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 36px;
-  height: 36px;
-  border-radius: 8px;
-  background: #1e4d3b;
-  color: #ffffff;
-  font-size: 1.1rem;
+  display: block;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
 }
 .site-header__toggle {
   display: flex;
@@ -874,6 +870,13 @@ ul {
   font-family: 'Fraunces', Georgia, 'Times New Roman', serif;
   font-size: 1.5rem;
   font-weight: 700;
+}
+.site-footer__logo {
+  display: block;
+  width: 96px;
+  height: auto;
+  margin-bottom: 1rem;
+  border-radius: 14px;
 }
 .site-footer__text {
   max-width: 320px;

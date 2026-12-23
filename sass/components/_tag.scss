@@ -1,0 +1,25 @@
+@use '../utilities' as *;
+
+// Bloque: etiqueta pequeña
+.tag {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 0.2rem $space-3;
+  border-radius: $radius-pill;
+  background: $color-forest-soft;
+  color: $color-forest;
+  font-size: 0.78rem;
+  font-weight: 600;
+
+  &--accent {
+    background: #fbe7d6;
+    color: $color-accent-dark;
+  }
+
+  &-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $space-2;
+    list-style: none;
+  }
+}

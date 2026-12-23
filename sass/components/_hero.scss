@@ -1,0 +1,84 @@
+@use '../utilities' as *;
+
+// Bloque: cabecera destacada de página
+.hero {
+  position: relative;
+  padding-block: $space-8;
+  text-align: center;
+
+  &__inner {
+    position: relative;
+    z-index: 1;
+    max-width: 760px;
+    margin-inline: auto;
+  }
+
+  &__eyebrow {
+    display: inline-block;
+    margin-bottom: $space-4;
+    padding: $space-1 $space-4;
+    border-radius: $radius-pill;
+    background: $color-forest-soft;
+    color: $color-forest;
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+
+  &__title {
+    margin-bottom: $space-5;
+  }
+
+  &__highlight {
+    color: $color-accent-dark;
+    font-style: italic;
+  }
+
+  &__lead {
+    max-width: 600px;
+    margin: 0 auto;
+    color: $color-muted;
+    font-size: 1.15rem;
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: $space-3;
+    margin-top: $space-6;
+  }
+
+  // Modificador: imagen de fondo a sangre con capa oscura
+  &--image {
+    display: flex;
+    align-items: center;
+    min-height: min(78vh, 680px);
+    padding-block: $space-9;
+    background-image: linear-gradient(180deg, rgba(19, 50, 39, 0.35) 0%, rgba(19, 50, 39, 0.72) 100%), var(--hero-image);
+    background-position: center;
+    background-size: cover;
+    color: $color-white;
+    .hero__title,
+    .hero__lead {
+      color: $color-white;
+    }
+    .hero__highlight {
+      color: #ffd7b0;
+    }
+    .hero__eyebrow {
+      background: rgba(255, 255, 255, 0.16);
+      color: $color-white;
+    }
+  }
+
+  &--compact {
+    min-height: 380px;
+    padding-block: $space-8;
+  }
+
+  &--plain {
+    padding-block: $space-8 $space-6;
+    border-bottom: 1px solid $color-line;
+    background: $color-cream;
+  }
+}

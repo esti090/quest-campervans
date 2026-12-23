@@ -32,14 +32,13 @@
     }
   }
 
+  // Logo SVG: el fondo se adapta al verde de la marca con un filtro SVG en el HTML
   &__logo {
-    @include flex-center;
-    width: 36px;
-    height: 36px;
-    border-radius: $radius-sm;
-    background: $color-forest;
-    color: $color-white;
-    font-size: 1.1rem;
+    display: block;
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
   }
 
   &__toggle {

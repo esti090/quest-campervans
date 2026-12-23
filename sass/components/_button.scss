@@ -1,0 +1,90 @@
+@use '../utilities' as *;
+
+// Bloque: botón
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: $space-2;
+  min-height: 44px;
+  padding: $space-3 $space-5;
+  border: 2px solid transparent;
+  border-radius: $radius-pill;
+  font: inherit;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background $transition, color $transition, border-color $transition, transform $transition;
+
+  &:hover {
+    transform: translateY(-1px);
+  }
+
+  &--primary {
+    background: $color-forest;
+    color: $color-white;
+    &:hover {
+      background: $color-forest-dark;
+    }
+  }
+
+  &--accent {
+    background: $color-accent-dark;
+    color: $color-white;
+    &:hover {
+      background: #9a4a14;
+    }
+  }
+
+  &--outline {
+    border-color: $color-forest;
+    color: $color-forest;
+    background: transparent;
+    &:hover {
+      background: $color-forest;
+      color: $color-white;
+    }
+  }
+
+  &--light {
+    background: $color-white;
+    color: $color-forest-dark;
+    &:hover {
+      background: $color-sand;
+    }
+  }
+
+  &--ghost-light {
+    border-color: rgba(255, 255, 255, 0.7);
+    color: $color-white;
+    background: transparent;
+    &:hover {
+      background: rgba(255, 255, 255, 0.12);
+    }
+  }
+
+  &--small {
+    min-height: 38px;
+    padding: $space-2 $space-4;
+    font-size: 0.9rem;
+  }
+
+  &--chip {
+    min-height: 38px;
+    padding: $space-2 $space-4;
+    border-color: $color-line;
+    background: $color-white;
+    color: $color-muted;
+    font-size: 0.9rem;
+    &[aria-pressed='true'] {
+      border-color: $color-forest;
+      background: $color-forest;
+      color: $color-white;
+    }
+  }
+
+  &--block {
+    width: 100%;
+  }
+}
